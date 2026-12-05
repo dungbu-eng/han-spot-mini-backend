@@ -1,0 +1,2618 @@
+[
+  {
+    "id": "BIW37014465AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014466AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37230106AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37230107AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37230108AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37230109AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014467AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014468AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015747AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014952AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000267",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015755AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015758AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032120AB",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032121AB",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000272",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37015736AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015735AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD-BIW32014142AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032037AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032038AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 4,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37015742AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015741AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD-BIW32014142AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37110240AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37110241AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000184",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 3,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032181AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032081AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37015733AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015331AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37240125AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37240121AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015770AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015757AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37240114AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37240115AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "BIW37240116AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015771AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015766AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37240108AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37240109AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032191AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032091AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37015253AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015266AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37240110AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37240111AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37010698AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015425AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014679AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015833AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [
+          {
+            "code": "BIW37014678AA",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          }
+        ],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 7,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90003088",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37240112AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37240113AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 3,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032064AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032080AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37010851AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015426AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37019556AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015342AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032182AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032082AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 6,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37014549AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015338AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015772AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015773AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032184AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032084AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIN37032139AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032039AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIN37032025AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032026AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90007075",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIN37032027AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032077AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37019558AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015832AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [
+          {
+            "code": "BIW37014677AA",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          }
+        ],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 7,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032034AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032035AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD99000181",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37019557AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37018600AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032132AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032032AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37014550AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015339AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015790AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015791AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032148AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032048AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37015792AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015793AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37016385AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014390AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032155AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032055AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 3,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37016384AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015188AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37018194AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37018181AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000268",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37011341AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37010540AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000267",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032151AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032051AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37010535AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37010536AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000267",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032168AB",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032068AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37011830AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015456AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015814AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015815AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000268",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 4,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37019212AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37019006AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37011834AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37010163AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015817AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015818AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000268",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 4,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37019211AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37019005AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000270",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032171AB",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032071AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37011904AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37011905AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000267",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015441AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015797AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032169AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032092AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37014855AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015686AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 3,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015445AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015788AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032149AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032049AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37015442AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015794AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37032152AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37032052AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37014572AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015468AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000117",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIN37033150AA",
+    "partCodeChuan": null,
+    "model": "VF5 CCB RHD",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIN37033151AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ],
+    "isComponent": true
+  },
+  {
+    "id": "BIW37011978AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37011979AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000267",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015762AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015830AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014857AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015692AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90005003",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 3,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015759AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37016372AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD90003088",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014574AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015469AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000117",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015554AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015400AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 4,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37012306AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015168AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 5,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015729AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015728AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014488AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014489AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015705AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015703AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 4,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015706AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015704AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 3,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014889AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014892AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [
+          {
+            "code": "BIW37014893AA",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          },
+          {
+            "code": "STD90005003",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          }
+        ],
+        "badge": "D"
+      },
+      {
+        "code": "BIW37016354AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [
+          {
+            "code": "BIW37014891AA",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          },
+          {
+            "code": "STD90005003",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 4,
+            "children": [],
+            "badge": "D"
+          }
+        ],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37014895AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37014898AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [
+          {
+            "code": "BIW37014899AA",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          },
+          {
+            "code": "STD90005003",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          }
+        ],
+        "badge": "D"
+      },
+      {
+        "code": "BIW37014896AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [
+          {
+            "code": "BIW37014897AA",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 1,
+            "children": [],
+            "badge": "D"
+          },
+          {
+            "code": "STD90005003",
+            "kind": "part",
+            "isConfidential": false,
+            "image": "",
+            "qty": 4,
+            "children": [],
+            "badge": "D"
+          }
+        ],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015718AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015716AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015714AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015712AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015717AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015715AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  },
+  {
+    "id": "BIW37015763AA",
+    "partCodeChuan": null,
+    "model": "VF5",
+    "hasPastDefect": false,
+    "isConfidential": false,
+    "image": "",
+    "defectImages": [],
+    "children": [
+      {
+        "code": "BIW37015764AA",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 1,
+        "children": [],
+        "badge": "D"
+      },
+      {
+        "code": "STD20000118",
+        "kind": "part",
+        "isConfidential": false,
+        "image": "",
+        "qty": 2,
+        "children": [],
+        "badge": "D"
+      }
+    ]
+  }
+]

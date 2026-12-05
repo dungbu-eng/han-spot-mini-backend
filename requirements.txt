@@ -1,0 +1,7 @@
+fastapi>=0.110.0
+uvicorn>=0.28.0
+pydantic>=2.6.0
+httpx>=0.25.0
+openpyxl>=3.1.2
+ortools>=9.8
+python-dotenv>=1.0.0
